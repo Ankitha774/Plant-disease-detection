@@ -1,0 +1,24 @@
+# Python cache
+__pycache__
+*.pyc
+
+# virtual envs
+
+venv/
+env/
+.venv/
+
+#Dataset
+dataset/
+*.pt
+*.pth
+*.ckpt
+
+# models
+*.pt 
+*.h5 
+
+# temporary files
+*.tmp
+*.log
+.DS_Store
